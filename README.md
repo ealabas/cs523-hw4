@@ -5,12 +5,12 @@
   - [+] verify dimensions and bias column
   - [+] visualize training samples
 
-- [ ] softmax linear classifier
-  - [ ] compute class scores
-  - [ ] implement numerically stable softmax
-  - [ ] compute cross-entropy loss
-  - [ ] add L2 regularization
-  - [ ] derive and implement analytic gradient
+- [+] softmax linear classifier
+  - [+] compute class scores
+  - [+] implement numerically stable softmax
+  - [+] compute cross-entropy loss
+  - [+] add L2 regularization
+  - [+] derive and implement analytic gradient
 
 - [ ] gradient checking
   - [ ] implement centered finite differences
