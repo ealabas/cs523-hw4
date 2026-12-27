@@ -12,11 +12,11 @@
   - [+] add L2 regularization
   - [+] derive and implement analytic gradient
 
-- [ ] gradient checking
-  - [ ] implement centered finite differences
-  - [ ] compare analytic and numerical gradients
-  - [ ] calculate maximum relative error for reg = 0
-  - [ ] calculate maximum relative error for reg = 0.1
+- [+] gradient checking
+  - [+] implement centered finite differences
+  - [+] compare analytic and numerical gradients
+  - [+] calculate maximum relative error for reg = 0
+  - [+] calculate maximum relative error for reg = 0.1
 
 - [ ] short answers
   - [ ] initial loss for a 10-class dataset
