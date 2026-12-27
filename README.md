@@ -1,9 +1,9 @@
 ## problem 1
 
-- [ ] dataset preparation
-  - [ ] load training and validation data
-  - [ ] verify dimensions and bias column
-  - [ ] visualize training samples
+- [+] dataset preparation
+  - [+] load training and validation data
+  - [+] verify dimensions and bias column
+  - [+] visualize training samples
 
 - [ ] softmax linear classifier
   - [ ] compute class scores
