@@ -32,12 +32,12 @@
   - [+] record loss history
   - [+] visualize training loss
 
-- [ ] hyperparameter tuning
-  - [ ] implement grid search
-  - [ ] handle divergent runs and ties
-  - [ ] evaluate validation accuracy
-  - [ ] select best hyperparameters
-  - [ ] evaluate the selected model on the test set
+- [+] hyperparameter tuning
+  - [+] implement grid search
+  - [+] handle divergent runs and ties
+  - [+] evaluate validation accuracy
+  - [+] select best hyperparameters
+  - [+] evaluate the selected model on the test set
 
 - [ ] short answers
   - [ ] regularization and validation set
@@ -46,7 +46,7 @@
 ## report
 
 - [ ] methods
-- [ ] prepare figures
+- [+] prepare figures
 - [ ] discuss results
 
 ## submission
