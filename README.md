@@ -24,13 +24,13 @@
 
 ## problem 2
 
-- [ ] minibatch SGD with momentum
-  - [ ] initialize weights and velocity
-  - [ ] implement random minibatch sampling
-  - [ ] implement cosine learning rate decay
-  - [ ] implement momentum update
-  - [ ] record loss history
-  - [ ] visualize training loss
+- [+] minibatch SGD with momentum
+  - [+] initialize weights and velocity
+  - [+] implement random minibatch sampling
+  - [+] implement cosine learning rate decay
+  - [+] implement momentum update
+  - [+] record loss history
+  - [+] visualize training loss
 
 - [ ] hyperparameter tuning
   - [ ] implement grid search
