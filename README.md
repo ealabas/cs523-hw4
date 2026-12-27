@@ -18,9 +18,9 @@
   - [+] calculate maximum relative error for reg = 0
   - [+] calculate maximum relative error for reg = 0.1
 
-- [ ] short answers
-  - [ ] initial loss for a 10-class dataset
-  - [ ] analytic vs numerical gradients
+- [+] short answers
+  - [+] initial loss for a 10-class dataset
+  - [+] analytic vs numerical gradients
 
 ## problem 2
 
@@ -39,15 +39,15 @@
   - [+] select best hyperparameters
   - [+] evaluate the selected model on the test set
 
-- [ ] short answers
-  - [ ] regularization and validation set
-  - [ ] momentum vs vanilla SGD
+- [+] short answers
+  - [+] regularization and validation set
+  - [+] momentum vs vanilla SGD
 
 ## report
 
 - [+] methods
 - [+] prepare figures
-- [ ] discuss results
+- [+] discuss results
 
 ## submission
 
