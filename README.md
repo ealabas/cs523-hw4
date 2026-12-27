@@ -45,7 +45,7 @@
 
 ## report
 
-- [ ] methods
+- [+] methods
 - [+] prepare figures
 - [ ] discuss results
 
